@@ -1,0 +1,43 @@
+profiles:
+  metal_fabrication:
+    label: Metal Fabrication
+    benchmarks:
+      inventory_days: 45
+      ccc_benchmark_days: 60
+      dso_benchmark_days: 45
+      dpo_benchmark_days: 45
+  electronics_assembly:
+    label: Electronics Assembly
+    benchmarks:
+      inventory_days: 30
+      ccc_benchmark_days: 45
+      dso_benchmark_days: 35
+      dpo_benchmark_days: 40
+  food_beverage:
+    label: Food & Beverage
+    benchmarks:
+      inventory_days: 25
+      ccc_benchmark_days: 40
+      dso_benchmark_days: 30
+      dpo_benchmark_days: 35
+  plastics_molding:
+    label: Plastics Injection Molding
+    benchmarks:
+      inventory_days: 35
+      ccc_benchmark_days: 55
+      dso_benchmark_days: 45
+      dpo_benchmark_days: 40
+  automotive_components:
+    label: Automotive Components
+    benchmarks:
+      inventory_days: 30
+      ccc_benchmark_days: 50
+      dso_benchmark_days: 45
+      dpo_benchmark_days: 50
+  pharma_packaging:
+    label: Pharma Packaging
+    benchmarks:
+      inventory_days: 20
+      ccc_benchmark_days: 35
+      dso_benchmark_days: 35
+      dpo_benchmark_days: 40
